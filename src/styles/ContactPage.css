@@ -1,0 +1,54 @@
+.contactPageImage {
+  background-image: url("../assets/heroImageOne.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.contact .contactbg {
+  background-color: #50c4ce;
+  height: 60vh;
+  width: 100%;
+}
+.error-text {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+}
+.contact .input-group {
+  position: relative;
+  margin-bottom: 15px;
+}
+.input-group input,
+.input-group textarea,
+.input-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  background-color: white;
+  appearance: none;
+}
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus {
+  border-color: var(--color-primary);
+  outline: none;
+  box-shadow: 0 0 5px rgba(30, 144, 255, 0.3);
+}
+.formbtn {
+  background: var(--color-primary);
+  width: 30%;
+  padding: 8px 10px;
+  color: white;
+  font-weight: 600;
+  border: 2px solid var(--color-primary);
+  transition: 0.4s;
+  border-radius: 6px;
+}
+.formbtn:hover {
+  background-color: white;
+  color: var(--color-primary);
+}

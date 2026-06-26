@@ -1,0 +1,33 @@
+.aboutImage {
+  background-image: url("../assets/real_estate_development.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.footbg {
+  background-image: url("/src/assets/shadowphoto-PdIISyFU.webp");
+  z-index: 0;
+  background-size: 100% 100%;
+}
+.floatUpAn {
+  animation: updownAn 4s ease-in-out infinite !important;
+}
+@keyframes updownAn {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+@keyframes spinBorder {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
