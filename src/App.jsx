@@ -4,6 +4,7 @@ import { Route, Routes } from "react-router-dom";
 import HomePage from "./pages/homePage/HomePage";
 import Loader from "./components/loader/Loader";
 import Footer from "./components/layout/footer/Footer";
+import AboutPage from "./pages/aboutPage/AboutPage";
 
 const ContactPage = lazy(() => import("./pages/ContactPage/ContactPage"));
 
@@ -25,6 +26,7 @@ function App() {
       <Suspense fallback={<Loader />}>
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
         </Routes>
       </Suspense>
