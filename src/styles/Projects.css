@@ -6,23 +6,27 @@
   background-attachment: fixed;
 }
 
-/* Custom arrows */
-.swiper-button-next,
-.swiper-button-prev {
-  background: #fff !important; 
-  border-radius: 9999px !important; 
-  width: 30px !important; 
-  height: 30px !important;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15) !important;
+/* Custom arrows — scoped to the projects page so id-specificity wins over
+   Swiper's defaults, and the arrow glyph is sized via --swiper-navigation-size */
+#projectPage .swiper-button-next,
+#projectPage .swiper-button-prev {
+  --swiper-navigation-size: 11px;
+  width: 24px;
+  height: 24px;
+  padding: 4px;
+  background: #fff;
+  border-radius: 9999px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
-.swiper-button-next::after,
-.swiper-button-prev::after {
-  font-size: 14px !important; 
-  color: #333 !important; 
+#projectPage .swiper-button-next::after,
+#projectPage .swiper-button-prev::after {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-primary);
 }
 
-.swiper-button-next:hover,
-.swiper-button-prev:hover {
-  background: #f9fafb !important; 
+#projectPage .swiper-button-next:hover,
+#projectPage .swiper-button-prev:hover {
+  background: #f9fafb;
 }

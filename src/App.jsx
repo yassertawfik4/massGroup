@@ -5,6 +5,8 @@ import HomePage from "./pages/homePage/HomePage";
 import Loader from "./components/loader/Loader";
 import Footer from "./components/layout/footer/Footer";
 import AboutPage from "./pages/aboutPage/AboutPage";
+import ServicePage from "./pages/servicePage/ServicePage";
+import ProjectsPage from "./pages/ProjectsPage/ProjectsPage";
 
 const ContactPage = lazy(() => import("./pages/ContactPage/ContactPage"));
 
@@ -27,6 +29,8 @@ function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPage />} />
+          <Route path="/services" element={<ServicePage />} />
+          <Route path="/projects" element={<ProjectsPage />} />
           <Route path="/contact" element={<ContactPage />} />
         </Routes>
       </Suspense>
