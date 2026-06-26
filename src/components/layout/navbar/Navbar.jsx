@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import masGroup from "../../../assets/masGroup.png";
-import { NavLink, useLocation, useNavigate } from "react-router-dom";
+import { NavLink, useLocation } from "react-router-dom";
 
 function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -9,11 +9,6 @@ function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const location = useLocation();
-  const navigate = useNavigate();
-
-  const isAdmin =
-    typeof window !== "undefined" &&
-    sessionStorage.getItem("isAdmin") === "true";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -41,14 +36,11 @@ function Navbar() {
   const closeMobileMenu = () => setIsMobileMenuOpen(false);
 
   const onHome = location.pathname.toLowerCase() === "/";
-  const isAdminRoute = location.pathname.toLowerCase().startsWith("/admin");
 
   // ========= Public Navbar =========
   return (
     <div
-      className={`fixed top-0 z-50 w-full transition-all duration-300 ${
-        isAdminRoute ? "hidden" : ""
-      }
+      className={`fixed top-0 z-50 w-full transition-all duration-300 
       ${!onHome || scrolled ? "bg-white shadow-md" : "bg-white"}
       ${showNavbar ? "translate-y-0" : "-translate-y-full"}
     `}
@@ -84,31 +76,6 @@ function Navbar() {
                   {item.label}
                 </NavLink>
               ))}
-
-              {/* Login / Logout */}
-              {!isAdmin ? (
-                <NavLink
-                  to="/login"
-                  className={({ isActive }) =>
-                    `text-[13px] font-semibold transition-all duration-300 hover:text-[var(--color-primary)] ${
-                      isActive
-                        ? "text-[var(--color-primary)]"
-                        : !onHome || scrolled
-                          ? "text-black"
-                          : "text-black"
-                    }`
-                  }
-                >
-                  Login
-                </NavLink>
-              ) : (
-                <button
-                  onClick={() => navigate("/admin")}
-                  className="text-[13px] font-semibold text-white bg-[var(--color-primary)] px-4 py-2 rounded-md hover:bg-[var(--color-primary)]/90 transition"
-                >
-                  AdminPage
-                </button>
-              )}
             </ul>
           </div>
 
@@ -177,24 +144,6 @@ function Navbar() {
                 {item.label}
               </NavLink>
             ))}
-
-            {/* Login / Logout (mobile) */}
-            {!isAdmin ? (
-              <NavLink
-                to="/login"
-                onClick={closeMobileMenu}
-                className="py-3 px-4 text-center transition-all duration-200 hover:bg-gray-50 text-gray-700 hover:text-[var(--color-primary)]"
-              >
-                Login
-              </NavLink>
-            ) : (
-              <button
-                onClick={() => navigate("/admin")}
-                className="mx-4 my-3 py-3 rounded-md bg-[var(--color-primary)] text-white font-semibold hover:bg-[var(--color-primary)]/90 transition"
-              >
-                AdminPage
-              </button>
-            )}
           </ul>
         </div>
       </div>
