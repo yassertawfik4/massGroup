@@ -1,4 +1,4 @@
-import masGroup from "../../../assets/masGroup.png";
+import masGroup from "../../../assets/masGroup.webp";
 import "../../../styles/footerAnimation.css";
 import { Link } from "react-router-dom";
 
@@ -11,7 +11,7 @@ function Footer() {
       <div className="container mx-auto px-3 flex flex-col md:flex-row justify-between py-6">
         {/* اللوجو + وصف */}
         <div className="mb-4 sm:mb-0">
-          <img className="w-44" src={masGroup} alt="Mas Group Logo" />
+          <img className="w-44" src={masGroup} alt="Mas Group Logo" width={635} height={382} />
           <p className="md:w-[450px] font-medium text-[13px] my-4 text-[#828282] leading-6">
             Mas Group for Industrial Solutions is a leading Egyptian contracting
             company established in 2019. We specialize in the construction of

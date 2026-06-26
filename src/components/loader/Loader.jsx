@@ -1,7 +1,7 @@
-import masGroup from "../../../src/assets/masGroub.jpg";
+import masGroup from "../../assets/masGroub.webp";
 function Loader() {
   return (
-    <div className="fixed inset-0 z-[60] grid place-items-center bg-white/80 backdrop-blur-sm">
+    <div className="fixed inset-0 z-[60] grid place-items-center bg-white">
       <div className="flex flex-col items-center">
         {/* Spinner circle with inner brand */}
         <div className="relative h-20 w-20">

@@ -2,10 +2,10 @@ import React from "react";
 import "../../../../styles/borderSpinAnimation.css";
 import { Link } from "react-router-dom";
 import underline from "../../../../assets/underline.svg";
-import serviceOne from "../../../../assets/Picture2.jpg";
-import serviceTwo from "../../../../assets/Picture3.jpg";
-import serviceThree from "../../../../assets/Picture4.jpg";
-import serviceFour from "../../../../assets/Picture1.jpg";
+import serviceOne from "../../../../assets/Picture2.webp";
+import serviceTwo from "../../../../assets/Picture3.webp";
+import serviceThree from "../../../../assets/Picture4.webp";
+import serviceFour from "../../../../assets/Picture1.webp";
 
 function OurServices() {
   const boxes = [

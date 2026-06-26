@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 import "../../../../styles/aboutSection.css";
 import aboutImage from "../../../../assets/about-shap.svg";
-import homeImage from "../../../../assets/Picture1.jpg";
+import homeImage from "../../../../assets/Picture1.webp";
 import "../../../../styles/button.css";
 import { Link } from "react-router-dom";
 import "aos/dist/aos.css";
@@ -106,7 +106,7 @@ function AboutSection() {
             data-aos="fade-left"
             className="relative flex items-center justify-center h-fit lg:block mt-10 "
           >
-            <img className="w-[700px] rounded-[10px]" src={homeImage} alt="" />
+            <img className="w-[700px] rounded-[10px]" src={homeImage} alt="" width={780} height={580} />
             <div className="absolute -top-3 sm:block hidden sm:w-20 sm:h-20 w-14 h-14 bg-white rounded-r-[14px] rounded-b-[10px] -left-1 md:-left-1 lg:-left-2"></div>
             <div className="absolute -bottom-2 sm:block hidden sm:w-20 sm:h-20 w-14 h-14 bg-white rounded-l-[14px] rounded-b-[10px] -right-0  md:right-0 lg:right-0"></div>
           </div>

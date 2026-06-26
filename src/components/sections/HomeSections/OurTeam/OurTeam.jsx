@@ -1,6 +1,6 @@
 import React from "react";
 import underline from "../../../../assets/underline.svg";
-import person from "../../../../assets/sas.jpg";
+import person from "../../../../assets/sas.webp";
 import { Link } from "react-router-dom";
 
 function OurTeam() {

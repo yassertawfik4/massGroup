@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import masGroup from "../../../assets/masGroup.png";
+import masGroup from "../../../assets/masGroup.webp";
 import { NavLink, useLocation } from "react-router-dom";
 
 function Navbar() {
@@ -51,6 +51,8 @@ function Navbar() {
           <div>
             <img
               src={masGroup}
+              width={635}
+              height={382}
               className={`${!onHome || scrolled ? "w-32" : "lg:w-38 w-32"}`}
               alt="MAS Group"
             />

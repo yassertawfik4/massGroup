@@ -18,15 +18,15 @@
 }
 
 .bg1 {
-  background-image: url("/src/assets/rev_home1_1.jpg");
+  background-image: url("../assets/rev_home1_1.webp");
   animation-delay: 0s;
 }
 .bg2 {
-  background-image: url("/src/assets/rev_home1_2.jpg");
+  background-image: url("../assets/rev_home1_2.webp");
   animation-delay: 7s;
 }
 .bg3 {
-  background-image: url("/src/assets/rev_home1_3.jpg");
+  background-image: url("../assets/rev_home1_3.webp");
   animation-delay: 14s;
 }
 
@@ -54,7 +54,7 @@
 }
 
 .footbg {
-  background-image: url("/src/assets/shadowphoto-PdIISyFU.webp");
+  background-image: url("../assets/shadowphoto-PdIISyFU.webp");
   z-index: 0;
   background-size: 100% 100%;
 }
